@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local artifacts not for the public repo
+/Screenshot*.png
+/old/
+.claude/scheduled_tasks.lock
+
+# using pnpm; ignore npm lockfile
+/package-lock.json
